@@ -189,6 +189,15 @@ be forwarded through LoRa.
 
 ## 📊 Results & Outcome
 
+### Outputs & Hardware Setup
+![Transmitter Output](Transmitter%20Output.png)
+
+![Receiver Output](Receiver%20output.png)
+
+![Project Setup A](Project%20SetupA.png)
+
+![Project Setup B](Project%20SetupB.png)
+
 The SOS Beacon system was implemented and tested as an emergency
 communication prototype.
 
@@ -224,8 +233,11 @@ SOS-Beacon/
 │   │
 │   └── Receiver/
 │       └── receiver.ino
-│
-├── sos beacon.pdf
-├── sos becan transmitter.pdf
-└── README.md
+├──Project SetupA.png
+├──Project SetupB.png
+├──Receiver output.png
+├──Transmitter Output.png
+├──sos beacon.pdf
+├──sos becan transmitter.pdf
+└──README.md
 ```
